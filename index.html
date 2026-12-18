@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>すみちゃんのホームページ</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sumika Online - すみちゃんの住処 -</h1>
+        </header>
+
+        <div class="preface">
+            <div class="row">
+                <div class="col-sm-offset-4 col-sm-2 col-md-offset-4 col-md-2 col-lg-offset-4 col-lg-2">
+                    <img src="img/neko.png" alt="スミチャンの写真" width="120" height="180">
+                </div>
+                <div class="col-sm-4 col-md-4 col-lg-4">
+                    <div id="showClock"></div> 
+                    <div class="motto">
+                        Playing Style<br>
+                        ||<br>
+                        「す・み・か」<br>
+                        （<span>す</span>なおな気持ちで<br>
+                        <span>み</span>んなと協力し<br>
+                        <span>か</span>んしゃを忘れず）
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="information">
+            <div class="row">
+                <div class="col-xs-1"></div>
+                <div class="col-xs-10">
+                   <h3>すみちゃんはどんな人？</h3>
+<ul>
+    <li><span>性格：</span> のんびり屋ですが、ゲームのランク上げには熱くなります。</li>
+    <li><span>今の目標：</span> この授業でHTMLをマスターして、自分だけの基地（Webサイト）を作ること！</li>
+    <li><span>野望：</span> いつか北海道の広大な大地を車で旅したいです。</li>
+</ul>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d751657.3230247563!2d139.56700857812498!3d42.6155325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f7556325433ceb7%3A0x39cb3c4b99b3b88!2z44Os44O844Kv44OS44Or772l44OV44Kh44O844Og!5e0!3m2!1sja!2sjp!4v1769061051064!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<h3>すみちゃんの趣味は？</h3>
+<ul>
+    <li><span>FPS：</span> 集中力が試される対戦が大好きです。</li>
+    <li><span>ノベルゲーム：</span> 週末にシナリオに没頭するのが至福の時間です。</li>
+    <li><span>お昼寝：</span> 最高のパフォーマンス（？）を出すための大事な休息です。</li>
+</ul>
+                    <h3>すみちゃんの推し動画リスト</h3>
+                    <ul>
+                        <li><a href="https://www.youtube.com/watch?v=roU2J2IQ_4Y" target="_blank">北海道で雪中車中泊💦</a></li>
+                        <li><a href="https://www.youtube.com/watch?v=4hCoqPb--AU" target="_blank">おすすめのノベルゲーム💦</a></li>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4hCoqPb--AU?si=w0AELUuN4D844HcW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </ul>
+                    <h3>FPS＆ノベルゲーマーの暇つぶし</h3>
+                        <p>反応速度を試してみて！</p>
+                    <div class="amusement">
+                        <button id="guess-time" class="btn btn-primary">【FPS】10秒ジャストで撃て！</button>
+                        <button id="omikuji" class="btn btn-success">【ノベルゲー】運命のルート選択</button>
+                    </div>
+                    <div class="reference">
+                        ◆ このWebページは、以下を参考にさせていただきました。
+                        <ul>
+                            <li>
+                                <a href="https://book.mynavi.jp/ec/products/detail/id=65861" target="_self">これからWebをはじめる人のHTML＆CSS、JavaScriptのきほんのきほん (たにぐちまこと著 マイナビ出版)</a>
+                            </li>
+                            <li>
+                                <a href="http://www.shurey.com/js/samples/2_msg10.html" target="_self">http://www.shurey.com/js/samples/2_msg10.html</a>
+                            </li>
+                            <li>
+                                <a href="https://www.kadokawa.co.jp/product/322101000833/" target="_self">改訂版 高校生からはじめるプログラミング (吉村総一郎著 KADOKAWA)</a>
+                            </li>
+                            <li>
+                                <a href="http://miyabi.gaiax.com/home/omikuji" target="_self">http://miyabi.gaiax.com/home/omikuji</a> (2022年12月現在閲覧不可)
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xs-1"></div>
+            </div>
+        </div>
+
+        <footer class="afterword">
+            <h2>最後まで読んでくれて感謝！あなたにも良い『ルート』が開けますように✨</h2>
+        </footer>
+    </div>
+ <script>
+        //*** 現在の日時を表示する *******************
+        // ゼロを追加する
+        var addZero = function(value) {
+            if (value < 10) {
+                value = '0' + value;
+            }
+            return value;
+        };        
+        timerID = setInterval('clock()', 100); //0.1秒毎にclock()を実行
+        function clock() {
+            document.getElementById("showClock").innerHTML = getNow();
+        }
+        function getNow() {
+            var now = new Date();
+            var year = now.getFullYear();
+            var month = now.getMonth() + 1; //１を足すこと
+            month = addZero(month);
+            var day = now.getDate();
+            day = addZero(day);
+            var dayOfWeek = now.getDay(); //曜日(0～6=日～土)
+            var hour = now.getHours();
+            hour = addZero(hour);
+            var min = now.getMinutes();
+            min = addZero(min);
+            var sec = now.getSeconds();
+            sec = addZero(sec);
+            //曜日の選択肢
+            var daysOfWeek = new Array("日", "月", "火", "水", "木", "金", "土");
+            //出力用
+            var s = "【" + year + "/" + month + "/" + day + " (" + daysOfWeek[dayOfWeek] + ") " + hour + ":" + min + ":" + sec + "】"; 
+            return s;
+        }
+        //*** 時間あてゲーム *******************
+        var startTime;
+        var gameOnGoing = false;
+        function start() {
+            startTime = Date.now();
+        }
+        function stop() {
+                var currentTime = Date.now();
+                var seconds = (currentTime - startTime) / 1000;
+                if (9.5 <= seconds && seconds <= 10.5) {
+                    alert(seconds + ' 秒ジャスト！神エイムならぬ神タイミング！天才プロゲーマーですか！？');
+                } else if ((8.5 <= seconds && seconds < 9.5) || (10.5 < seconds && seconds <= 11.5)) {
+                    alert(seconds + ' 惜しい！反応速度は悪くないけど、あと一歩！もう1マッチ行く？');
+                } else {
+                    alert(seconds + ' ざんねん！ラグが発生したかな？次は集中してリトライ！');
+                }
+            // }
+        }
+        document.getElementById('guess-time').addEventListener('click', function() {
+            if (gameOnGoing) {
+                gameOnGoing = false;
+                stop();
+            } else if (confirm('[OK] を押して10秒経ったと思ったら、[時間あてゲーム] ボタンをクリックしてください')) {
+                gameOnGoing = true;
+                start();
+            }
+        });
+        //*** おみくじ *******************
+        document.getElementById('omikuji').addEventListener('click', function() {
+            var message = "";
+            var fortuneValue;
+            // Math.random()で0以上1未満の乱数を取得します。
+            // 100倍して1を加えてから小数点以下を切り捨てると、
+            // 1以上100以下の整数になります。
+            fortuneValue = Math.floor(Math.random() * 100) + 1;
+            // メッセージの中で改行したいときは「\n」を指定します。
+            message = "今日のあなたの運勢は " + fortuneValue + " 点\n\n";
+            if (fortuneValue >= 80) {
+                message += "【真エンド確定】今日は何を選んでもハッピーエンド！最高の一日になります♡";
+            } else if (fortuneValue >= 60) {
+                message += "【グッドエンド】安定した運勢。お散歩中にいいイベントが発生する予感！";
+            } else if (fortuneValue >= 40) {
+                message += "【ノーマルエンド】可もなく不可もなく。お昼寝して体力を温存しましょう。";
+            } else if (fortuneValue >= 20) {
+                message += "【バッドエンド回避不能？】今日は無理せず、家でゆっくりゲームして過ごして～";
+            } else {
+                message += "【バッドエンド回避不能？】今日は無理せず、家でゆっくりゲームして過ごして～";
+            }
+            alert(message);
+            });
+    </script>
+</body>
+</html>
